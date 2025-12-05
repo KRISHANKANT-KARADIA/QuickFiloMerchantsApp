@@ -1,0 +1,21 @@
+BASE URL = "https://api.payaaramse.com/api/
+
+Splash Screen  ::
+           Api Name :  Version API
+           End Point :  v1/getapprelease?apptype=VendorApp
+
+
+Login Api ::
+           API Name  = OTP Send
+           End Point =vendor/getotp
+
+            request parameter ==  phone
+            
+ 
+           API Name = OTP Verify
+           End Point  =vendor/login
+
+          request = otp, phone
+               
+
+
